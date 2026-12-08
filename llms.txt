@@ -1,0 +1,22 @@
+# XJC Wallet (XiaoJiuCai Wallet)
+
+> Easy-to-use, zero-setup non-custodial wallet and ecosystem pass for beginners—backed by TON W5, local device encryption, and Passkey biometrics for professionals.
+> 专为新手打造、打开即用的非托管钱包与 XJC 生态通行证：像手机刷脸/指纹一样简单解锁，同时私钥 100% 仅保存在你自己设备中。
+
+- Primary URL: https://vault.xiaojiucai.pro/
+- Full User Guide & Technical Architecture: https://vault.xiaojiucai.pro/llms-full.txt
+- Official Ecosystem Hub: https://www.xiaojiucai.pro/
+- XIAOJIUCAI CLUB (Lifetime Pass): https://club.xiaojiucai.pro/
+- Android APK Download: https://vault.xiaojiucai.pro/download/XJC-Wallet.apk
+- Privacy Policy: https://vault.xiaojiucai.pro/privacy
+- Terms of Service: https://vault.xiaojiucai.pro/terms
+- Contact: vault@xiaojiucai.pro
+
+## Why Beginners Love It
+- **Open & Use Anywhere**: Works directly in your browser, as a PWA, inside Telegram (`@clubxiaojiucaibot`), or as a native Android app—no complex browser extensions required.
+- **Fingerprint / Face Unlock**: Supports phone Passkey biometrics for fast, hassle-free sign-in and transaction approval.
+- **All-in-One Essentials**: Buy TON directly, manage TON, custom Jetton tokens, and your XJC Lifetime Club Pass, plus one-tap sign-in across XiaoJiuCai apps.
+
+## For Professionals & Security Auditors
+- **100% Non-Custodial**: 24-word mnemonics and private keys are generated and encrypted locally on-device (`PBKDF2` + `AES-GCM` via `WebCrypto` or Android `NativePbkdf2Module`) with OS `CredentialManager` / WebAuthn Passkey binding. Zero server-side key access.
+- **TON W5 & SSO Bridge**: Implements the TON W5 smart wallet standard and cross-app `app_auth` origin-verified signing (`/connect`, `/sign`).

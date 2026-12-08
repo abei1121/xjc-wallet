@@ -1,0 +1,57 @@
+# XJC Wallet — 新手友好使用指南与专业技术白皮书
+
+> **给新手**：打开网页或 Telegram 就能用的安全钱包，像手机刷脸/指纹一样解锁，买币、管资产、领生态会员卡一步到位。
+> **给专业人士**：100% 端侧非托管 TON W5 智能钱包，采用本地 PBKDF2 + AES-GCM 加密、OS Passkey (`CredentialManager` / WebAuthn) 与跨应用 `app_auth` 签名网关。
+
+- **官网入口**: https://vault.xiaojiucai.pro/
+- **Android 客户端**: https://vault.xiaojiucai.pro/download/XJC-Wallet.apk
+- **Telegram 小程序**: `@clubxiaojiucaibot`
+- **生态主站**: https://www.xiaojiucai.pro/
+- **XJC 生态通行证**: https://club.xiaojiucai.pro/
+- **联系邮箱**: vault@xiaojiucai.pro
+
+---
+
+## 第一部分：新手快速上手（零门槛体验）
+
+### 1. 打开即用，不用折腾插件
+不需要在电脑上装复杂的浏览器插件，也不需要折腾繁琐配置：
+- 手机/电脑浏览器打开 `vault.xiaojiucai.pro` 即可创建或导入钱包（支持添加到桌面作为 PWA 应用）；
+- 也可以直接在 Telegram 里打开 `@clubxiaojiucaibot`，或下载轻量 Android 原生 App。
+
+### 2. 像手机刷脸/指纹一样简单安全
+- **生物识别一键解锁**：支持手机系统级 Passkey（指纹 / 面容），日常解锁和确认转账只需刷脸或按指纹。
+- **资产只归你自己**：助记词和私钥只保存在你自己的手机或电脑里，小韭菜服务器**绝对不会、也无法**触碰你的私钥或转移你的资产。
+
+### 3. 日常核心功能
+- **买币与资产管理**：内置 Buy TON 买币入口，支持 TON 主币、自定义 Jetton 代币收发，以及 NFT 与 **XJC 永久会员卡**展示。
+- **生态一键通行**：在 `xiaojiucai.pro` 或 `club.xiaojiucai.pro` 登录或领取会员卡时，可一键唤起 XJC Wallet 授权签名，无需手动复制粘贴私钥或助记词。
+
+---
+
+## 第二部分：新手常见问题 (FAQ)
+
+- **Q: 我是纯新手，第一次用加密货币钱包，XJC Wallet 适合我吗？**
+  - A: 非常适合。打开网页或 Telegram 就能用，支持指纹/面容 Passkey 快速解锁和内置买 TON 入口，界面简洁，但依然保持“资产完全归你自己”的非托管安全标准。
+- **Q: 钱放在 XJC Wallet 安全吗？官方能动我的币吗？**
+  - A: 安全且官方无法动用。你的助记词和私钥只在你本地设备生成并加密存储，服务器永远拿不到你的私钥，但请务必妥善备份好你的 24 个助记词。
+- **Q: 在哪里可以使用 XJC Wallet？**
+  - A: 支持网页版 / PWA（`https://vault.xiaojiucai.pro/`）、Telegram 小程序（`@clubxiaojiucaibot`）以及 Android 原生 APK（`https://vault.xiaojiucai.pro/download/XJC-Wallet.apk`）。
+
+---
+
+## 第三部分：专业技术架构与安全模型 (For Developers & Auditors)
+
+### 1. 零知识端侧密钥托管 (Zero-Knowledge Client Custody)
+- **端侧生成**：24 词 TON 助记词与密钥对 100% 在客户端本地生成，服务端（Rust / Axum）零私钥触达与零持久化存储。
+- **端侧加密派生**：
+  - **Android (`arm64-v8a`)**：通过原生 `NativePbkdf2Module` 执行硬件加速 PBKDF2 密钥派生与 AES-GCM 本地保险库加密，并绑定 Android `CredentialManager` 实现 Passkey 生物识别快速解锁。
+  - **Web / PWA / Telegram Mini App**：基于浏览器 `WebCrypto` API（`PBKDF2` + `AES-GCM`）与同源隔离存储，结合 WebAuthn Passkey。
+
+### 2. 链上标准与资产支持
+- 原生实现 **TON W5** 智能钱包合约标准。
+- 支持 Toncoin (TON)、自定义 Jetton 代币余额查询/转账及 NFT 资产解析，内置多节点去中心化 RPC 容错切换。
+
+### 3. 跨应用 `app_auth` SSO 签名网关
+- 生态应用（如 `www.xiaojiucai.pro`、`club.xiaojiucai.pro`）通过 `/connect` 与 `/sign` 路由唤起 XJC Wallet。
+- 钱包端执行来源域名校验（Origin Verification）与用户显式生物识别/密码确认，在本地完成签名后将授权凭证回传调用方。
