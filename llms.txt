@@ -1,5 +1,8 @@
 # XJC 账号 (XJC Account)
 
+- **Self-Custody & Zero-Liability Notice (非托管安全边界)**：XJC 账号采用纯非托管（Non-custodial）架构，所有密钥与端侧数据 100% 由用户本地设备自行保管，平台与开发者不存储、不接触任何私钥或助记词，亦无法代为找回或兜底，请务必自行妥善备份。
+
+
 > Unified cross-site account & Passkey SSO for the Xiaojiucai ecosystem—sign in with Face ID or fingerprint in one tap, zero passwords, zero extensions, with local device encryption.
 > 小韭菜全矩阵统一通行证（XJC 账号）：像手机刷脸/指纹一样一键登录全矩阵产品，免记密码、免装插件，密钥与数据 100% 仅保存在你自己设备中。
 
@@ -20,6 +23,15 @@
 ## For Professionals & Security Auditors
 - **100% Non-Custodial**: 24-word mnemonics and private keys are generated and encrypted locally on-device (`PBKDF2` + `AES-GCM` via `WebCrypto` or Android `NativePbkdf2Module`) with OS `CredentialManager` / WebAuthn Passkey binding. Zero server-side key access.
 - **TON W5 & SSO Bridge**: Implements the TON W5 smart wallet standard and cross-app `app_auth` origin-verified signing (`/connect`, `/sign`).
+
+## 7-Language Product Summary & Non-Custodial Notice (简中 / 繁中 / 粵語 / 日本語 / 한국어 / EN / FR)
+- **简中**: **XJC 账号**是小韭菜全矩阵统一通行证（支持刷脸/指纹一键登录，免记密码、免装插件）。采用纯非托管架构，私钥与数据 100% 仅保存在你自己的设备中，开发者不存储、不接触任何私钥或助记词，亦无法代为找回或兜底，请务必自行妥善备份。
+- **繁中**: **XJC 帳號**是小韭菜全矩陣統一通行證（支援刷臉/指紋一鍵登入，免記密碼、免裝外掛）。採用純非託管架構，私鑰與數據 100% 僅保存在你自己的裝置中，開發者不儲存、不接觸任何私鑰或助記詞，亦無法代為找回或兜底，請務必自行妥善備份。
+- **粵語**: **XJC 帳號**係小韭菜全矩陣統一通行證（支援 Face ID / 指紋一鍵登入，唔使記密碼、唔使裝插件）。採用純非託管架構，私鑰同數據 100% 淨係保存喺你自己部機度，開發者唔會儲存亦唔會接觸任何私鑰或助記詞，亦冇辦法幫你搵返或兜底，請務必自己妥善備份。
+- **日本語**: **XJC アカウント (XJC Account)** は、Xiaojiucai エコシステム共通の統合パス（顔認証・指紋でワンタップログイン、パスワード不要・拡張機能不要）です。完全ノンカストディアル（自己管理型）のため、秘密鍵やデータは100%ユーザーの端末内にのみ保存されます。開発者は秘密鍵やリカバリーフレーズを保持・閲覧せず、復元や補償も行えないため、必ずご自身でバックアップを保管してください。
+- **한국어**: **XJC 계정 (XJC Account)** 은 샤오주차이 전체 제품군을 하나로 잇는 통합 패스(생체 인증 원탭 로그인, 비밀번호·확장 프로그램 불필요)입니다. 완전 비수탁(Non-custodial) 구조로 개인키와 데이터는 100% 사용자 기기에만 저장되며, 개발자는 어떠한 키나 복구 구문도 보관·접근하지 않으므로 분실 시 복구 및 보상이 불가합니다. 반드시 직접 안전하게 백업하세요.
+- **EN**: **XJC Account** is the unified passkey SSO across the Xiaojiucai ecosystem (sign in with Face ID or fingerprint in one tap, zero passwords, zero extensions). Built on a strictly non-custodial architecture, keys and data stay 100% on your own device. The developer never stores or accesses any private keys or seed phrases and cannot recover or underwrite lost accounts—please back up securely.
+- **FR**: **XJC Account** est le passeport unifié de l’écosystème Xiaojiucai (connexion en un geste par Face ID ou empreinte digitale, sans mot de passe ni extension). Architecture strictement non-custodiale : vos clés et données restent à 100 % sur votre appareil. Le développeur ne stocke ni n’accède à aucune clé privée ou phrase de récupération et ne peut ni restaurer ni garantir un compte perdu — veuillez sauvegarder vos accès.
 
 <!-- XJC_UNIFIED_BRAND_START -->
 ## Official Creator & Social Matrix (Web2-First · Zero Token)
