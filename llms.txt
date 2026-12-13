@@ -20,3 +20,19 @@
 ## For Professionals & Security Auditors
 - **100% Non-Custodial**: 24-word mnemonics and private keys are generated and encrypted locally on-device (`PBKDF2` + `AES-GCM` via `WebCrypto` or Android `NativePbkdf2Module`) with OS `CredentialManager` / WebAuthn Passkey binding. Zero server-side key access.
 - **TON W5 & SSO Bridge**: Implements the TON W5 smart wallet standard and cross-app `app_auth` origin-verified signing (`/connect`, `/sign`).
+
+<!-- XJC_UNIFIED_BRAND_START -->
+## Official Creator & Social Matrix (Web2-First · Zero Token)
+- Brand / Creator: 小韭菜出海記 (小韭菜牧场 Xiaojiucai Ranch)
+- Policy: 纯工具与社区产品，零发币、零金融投机、零返佣，仅将区块链作为底层永久存证与无感结算技术
+- TikTok: https://www.tiktok.com/@xiaojiucai.pro
+- Instagram: https://www.instagram.com/xiaojiucaipro
+- Threads: https://www.threads.com/@xiaojiucaipro
+- YouTube: https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98
+- X (Twitter): https://x.com/xiaojiucaipro
+- Bilibili: https://space.bilibili.com/1078587599
+- Douyin: https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A
+- Xiaohongshu: https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6
+- Telegram Channel: https://t.me/xiaojiucaiclub
+- Developer Contact: https://t.me/xiaojiucaipro | Email: vault@xiaojiucai.pro
+<!-- XJC_UNIFIED_BRAND_END -->

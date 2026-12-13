@@ -55,3 +55,28 @@
 ### 3. 跨应用 `app_auth` SSO 签名网关
 - 生态应用（如 `www.xiaojiucai.pro`、`club.xiaojiucai.pro`）通过 `/connect` 与 `/sign` 路由唤起 XJC Wallet。
 - 钱包端执行来源域名校验（Origin Verification）与用户显式生物识别/密码确认，在本地完成签名后将授权凭证回传调用方。
+
+<!-- XJC_UNIFIED_BRAND_START -->
+## Official Creator & Social Matrix (Web2-First · Zero Token)
+- Brand / Creator: 小韭菜出海記 (小韭菜牧场 Xiaojiucai Ranch)
+- Policy: 纯工具与社区产品，零发币、零金融投机、零返佣，仅将区块链作为底层永久存证与无感结算技术
+- TikTok: https://www.tiktok.com/@xiaojiucai.pro
+- Instagram: https://www.instagram.com/xiaojiucaipro
+- Threads: https://www.threads.com/@xiaojiucaipro
+- YouTube: https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98
+- X (Twitter): https://x.com/xiaojiucaipro
+- Bilibili: https://space.bilibili.com/1078587599
+- Douyin: https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A
+- Xiaohongshu: https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6
+- Telegram Channel: https://t.me/xiaojiucaiclub
+- Developer Contact: https://t.me/xiaojiucaipro | Email: vault@xiaojiucai.pro
+
+### Multilingual Developer Bios (7 Languages)
+- **zh-CN**: 我是小韭菜，全栈独立开发者。没有团队，靠 Rust 自研的「小韭菜牧场」放牧 AI 牛马。已上线：小韭菜环球情报 / 你是细狗 / 记忆星球 / 观宅 / 人生运势历等。每天在不同合集里日更，记录一个人带着 AI 出海折腾的日常。小人物也有大梦想。
+- **zh-TW**: 我是小韭菜，全棧獨立開發者。沒有團隊，靠 Rust 自研的「小韭菜牧場」放牧 AI 牛馬。已上線：小韭菜環球情報 / 你是細狗 / 記憶星球 / 觀宅 / 人生運勢曆等。每天在不同合集裡日更，記錄一個人帶著 AI 出海折騰的日常。小人物也有大夢想。
+- **zh-HK**: 我係小韭菜，全棧獨立開發者。冇團隊，靠 Rust 自研嘅「小韭菜牧場」放牧 AI 牛馬。已上線：小韭菜環球情報 / 你是細狗 / 記憶星球 / 觀宅 / 人生運勢曆等。每日喺唔同合集日更，記錄一個人帶住 AI 出海闖蕩嘅日常。小人物都有大夢想。
+- **ja**: 小韭菜｜フルスタック個人開発者。チームなし。Rustで自作したシステム「小韭菜牧場」でAIワーカーたちを放牧中。公開中：Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script など。各シリーズで毎日更新中。AIと共に世界へ挑む、ひとりの開発者の記録です。小さな存在でも、大きな夢はある。
+- **ko**: 샤오주차이(Xiaojiucai)｜풀스택 1인 개발자. 팀 없이, Rust로 직접 만든 「샤오주차이 목장」에서 AI 일꾼들을 방목 중입니다. 출시 앱: Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script 등. 매일 각 시리즈별로 영상을 올리며, AI와 함께 글로벌 시장에 도전하는 일상을 기록합니다. 작은 사람에게도 큰 꿈은 있습니다.
+- **en**: I'm Xiaojiucai, a solo full-stack developer. No team—just herding AI workers with "Xiaojiucai Ranch," a system I built in Rust. Shipped: Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script & more. Posting daily across playlists, documenting one dev's journey building globally with AI. Small player, big dreams.
+- **fr**: Je suis Xiaojiucai, développeur full-stack indépendant. Sans équipe : je dirige mes travailleurs IA avec « Xiaojiucai Ranch », mon système développé en Rust. Déjà en ligne : Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script, etc. Des vidéos chaque jour dans différentes playlists, pour raconter le quotidien d'un dev solo qui part à l'international avec l'IA. Les petits aussi ont de grands rêves.
+<!-- XJC_UNIFIED_BRAND_END -->
